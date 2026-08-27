@@ -1,9 +1,20 @@
 ---
 author: Nicola F. Müller
-level: Easy
 title: Bayesian Skyline with adaptive parallel Tempering with CoupledMCMC Tutorial
 subtitle: Adaptive parallel Tempering
-beastversion: 2.6.0
+beastversion_tutorial: 2.6.0
+workflow: Troubleshooting
+status: current
+keywords:
+- parallel tempering
+- MCMC
+- skyline
+- coalescent
+- molecular clock
+packages:
+- CoupledMCMC
+domains:
+- epidemiology
 ---
 
 
